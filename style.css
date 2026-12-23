@@ -1,0 +1,129 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #071b52, #1269c7, #55c7ff);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 35px 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px #0004;
+}
+
+h1 {
+    color: #1269c7;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.stopwatch {
+    background: #101b45;
+    padding: 30px 15px;
+    border-radius: 15px;
+}
+
+#display {
+    color: white;
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    font-family: monospace;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#startBtn {
+    background: #16a34a;
+}
+
+#pauseBtn {
+    background: #f59e0b;
+}
+
+#resetBtn {
+    background: #dc2626;
+}
+
+#lapBtn {
+    background: #2563eb;
+}
+
+button:hover {
+    transform: scale(1.08);
+    opacity: 0.85;
+}
+
+.lap-section {
+    margin-top: 30px;
+}
+
+h3 {
+    color: #1269c7;
+    margin-bottom: 15px;
+}
+
+#lapList {
+    list-style: none;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+#lapList li {
+    background: #e8f2ff;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    color: #101b45;
+    font-weight: bold;
+}
+
+@media (max-width: 450px) {
+    #display {
+        font-size: 32px;
+    }
+
+    button {
+        padding: 10px 14px;
+    }
+
+    .container {
+        padding: 25px 15px;
+    }
+}
